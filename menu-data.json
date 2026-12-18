@@ -18,6 +18,12 @@
       "type": "lunch",
       "name": "Lasagne",
       "dates": []
+    },
+    {
+      "id": "0951d9ce-14dd-46fe-8d62-036ddcf5528e",
+      "type": "dinner",
+      "name": "Šúlance",
+      "dates": []
     }
   ]
 }
