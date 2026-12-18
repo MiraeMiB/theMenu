@@ -36,6 +36,12 @@
       "type": "dinner",
       "name": "Omeleta",
       "dates": []
+    },
+    {
+      "id": "444a83ba-9197-4b5c-8f30-f9460b102072",
+      "type": "dinner",
+      "name": "Volské oko",
+      "dates": []
     }
   ]
 }
