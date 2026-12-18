@@ -12,6 +12,12 @@
       "type": "lunch",
       "name": "Kura + ryža",
       "dates": []
+    },
+    {
+      "id": "3a875a5a-0a63-4793-8338-2bc96c1bc737",
+      "type": "lunch",
+      "name": "Lasagne",
+      "dates": []
     }
   ]
 }
