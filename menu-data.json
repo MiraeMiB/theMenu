@@ -24,6 +24,12 @@
       "type": "dinner",
       "name": "Šúlance",
       "dates": []
+    },
+    {
+      "id": "95ef02b0-18cc-4308-9561-a1d2909f0b05",
+      "type": "dinner",
+      "name": "Pizza",
+      "dates": []
     }
   ]
 }
