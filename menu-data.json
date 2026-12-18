@@ -42,6 +42,12 @@
       "type": "dinner",
       "name": "Volské oko",
       "dates": []
+    },
+    {
+      "id": "8771f171-3e5e-4bd1-8585-dcdaa00d2211",
+      "type": "dinner",
+      "name": "Kurací stripsy",
+      "dates": []
     }
   ]
 }
