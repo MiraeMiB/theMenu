@@ -30,6 +30,12 @@
       "type": "dinner",
       "name": "Pizza",
       "dates": []
+    },
+    {
+      "id": "9e29eb4e-f49e-4c57-929a-11cf40286a0e",
+      "type": "dinner",
+      "name": "Omeleta",
+      "dates": []
     }
   ]
 }
