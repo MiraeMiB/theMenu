@@ -1,4 +1,11 @@
 {
   "version": 1,
-  "meals": []
+  "meals": [
+    {
+      "id": "946075fa-7fe3-42ba-afd4-5edcefcc3aa0",
+      "type": "lunch",
+      "name": "Sekanka",
+      "dates": []
+    }
+  ]
 }
