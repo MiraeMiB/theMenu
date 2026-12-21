@@ -37,7 +37,9 @@
       "id": "9e29eb4e-f49e-4c57-929a-11cf40286a0e",
       "type": "dinner",
       "name": "Omeleta",
-      "dates": []
+      "dates": [
+        "2026-12-21"
+      ]
     },
     {
       "id": "444a83ba-9197-4b5c-8f30-f9460b102072",
