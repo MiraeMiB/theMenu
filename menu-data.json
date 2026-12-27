@@ -122,6 +122,12 @@
       "type": "lunch",
       "name": "Paprikáš",
       "dates": []
+    },
+    {
+      "id": "5fb3d50f-023e-4adf-b7df-b480d1cdebdc",
+      "type": "lunch",
+      "name": "Guláš",
+      "dates": []
     }
   ],
   "plans": {}
