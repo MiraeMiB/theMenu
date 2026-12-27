@@ -92,6 +92,12 @@
       "type": "lunch",
       "name": "Trhané maso",
       "dates": []
+    },
+    {
+      "id": "1cf28b07-7a77-43b2-837a-1db55920c187",
+      "type": "lunch",
+      "name": "Smažák",
+      "dates": []
     }
   ],
   "plans": {}
