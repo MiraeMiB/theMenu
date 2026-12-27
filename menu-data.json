@@ -109,7 +109,9 @@
       "id": "0859a953-d772-4a05-90f0-77597c25af9c",
       "type": "lunch",
       "name": "Curry",
-      "dates": []
+      "dates": [
+        "2026-12-27"
+      ]
     },
     {
       "id": "94f9dad4-73d6-4035-a637-b17ce6edd8d8",
