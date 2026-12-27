@@ -152,6 +152,12 @@
       "type": "lunch",
       "name": "Guláš+Palacinky",
       "dates": []
+    },
+    {
+      "id": "3729dee2-e8d2-40b7-aeed-c183cb4dcc48",
+      "type": "lunch",
+      "name": "Pizza",
+      "dates": []
     }
   ],
   "plans": {
