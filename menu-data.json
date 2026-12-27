@@ -68,6 +68,13 @@
       "dates": [
         "2026-12-22"
       ]
+    },
+    {
+      "id": "152b9776-8a39-410d-b916-c337c38a5db1",
+      "type": "lunch",
+      "name": "Bramboráky",
+      "dates": []
     }
-  ]
+  ],
+  "plans": {}
 }
