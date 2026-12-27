@@ -140,6 +140,12 @@
       "type": "lunch",
       "name": "Sushi",
       "dates": []
+    },
+    {
+      "id": "00905225-2959-4cf8-9830-f14d08b80e96",
+      "type": "lunch",
+      "name": "Bolognese",
+      "dates": []
     }
   ],
   "plans": {}
