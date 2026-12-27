@@ -104,6 +104,12 @@
       "type": "lunch",
       "name": "Čínske nudle",
       "dates": []
+    },
+    {
+      "id": "0859a953-d772-4a05-90f0-77597c25af9c",
+      "type": "lunch",
+      "name": "Curry",
+      "dates": []
     }
   ],
   "plans": {}
