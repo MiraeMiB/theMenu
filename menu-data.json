@@ -86,6 +86,12 @@
       "type": "lunch",
       "name": "Rízky",
       "dates": []
+    },
+    {
+      "id": "fb4a67fa-96f5-4b1f-b10d-1aaa27a085bb",
+      "type": "lunch",
+      "name": "Trhané maso",
+      "dates": []
     }
   ],
   "plans": {}
