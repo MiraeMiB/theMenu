@@ -80,6 +80,12 @@
       "type": "lunch",
       "name": "Francuzáky",
       "dates": []
+    },
+    {
+      "id": "9c028fcc-ff96-42d8-9389-4b34ca87f282",
+      "type": "lunch",
+      "name": "Rízky",
+      "dates": []
     }
   ],
   "plans": {}
