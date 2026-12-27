@@ -110,6 +110,12 @@
       "type": "lunch",
       "name": "Curry",
       "dates": []
+    },
+    {
+      "id": "94f9dad4-73d6-4035-a637-b17ce6edd8d8",
+      "type": "lunch",
+      "name": "Langoše",
+      "dates": []
     }
   ],
   "plans": {}
