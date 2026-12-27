@@ -98,6 +98,12 @@
       "type": "lunch",
       "name": "Smažák",
       "dates": []
+    },
+    {
+      "id": "cb3d1d44-7de6-4840-a7d2-19bbf9c70312",
+      "type": "lunch",
+      "name": "Čínske nudle",
+      "dates": []
     }
   ],
   "plans": {}
